@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1112 277" fill="#c56b43">
+<defs>
+ <filter color-interpolation-filters="sRGB" id="rag" x="-4%" y="-6%" width="108%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".135 .32" numOctaves="2" seed="41" result="fibres"/><feDisplacementMap in="SourceGraphic" in2="fibres" scale="4"/></filter>
+ <pattern id="scratches" width="79" height="73" patternUnits="userSpaceOnUse"><rect width="79" height="73" fill="white"/><path d="m3 55 18-3-15 4zM45 31l6-.7-5 1.8zM27 8l1-2 2 1zM59 64l.7-3 .8 2z" fill="#202020"/></pattern>
+ <mask id="ink"><rect width="100%" height="100%" fill="url(#scratches)"/></mask>
+</defs>
+<g mask="url(#ink)"><g filter="url(#rag)" fill-rule="evenodd">
+<!-- The diagonals, joins and counters are drawn separately for this masthead. -->
+<path d="M5 249Q37 194 74 119L120 35 108 25 187 9Q177 66 172 124L166 208 180 215 118 232 121 190 73 195 50 238 19 245 1 257ZM87 162L128 154 144 59Q124 89 87 162Z"/>
+<path d="M158 235Q182 166 198 61L191 44Q233 20 279 17 330 13 325 53 321 100 264 132L295 202 333 270Q292 241 261 209L226 157 215 219ZM240 61 227 124Q271 96 278 72 282 49 259 54Z"/>
+<path d="M417 85 450 39Q440 5 400 13 349 18 322 63 292 106 292 165 293 222 337 227 381 230 416 181L425 147Q388 181 366 178 338 176 351 122 365 61 390 54 408 47 406 79L400 100Z"/>
+<path d="M396 231 439 55 436 32 496 16 475 110 526 91 545 23 599 8 570 119 545 216 490 230 516 125 463 146 445 216Z"/>
+<path d="M537 237 556 209 605 48 597 37 676 17 662 44 608 205 612 222Z"/>
+<path d="M659 28 727 14 705 72 671 174Q721 112 773 23L830 9Q803 53 762 110L671 237 616 245 630 179Z"/>
+<path d="M755 225Q782 162 821 43L813 27 1004 9 958 49 868 65 849 113 960 83 935 119 833 151 816 189Q924 166 1097 141 1036 162 960 185L778 241 742 249Z"/>
+</g></g></svg>

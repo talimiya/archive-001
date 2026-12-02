@@ -1,0 +1,211 @@
+{
+  "opening": [
+    "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_0004.jpg",
+    "IMG_0004.jpg  /  Coastal editorial"
+  ],
+  "index_rows": [
+    [
+      [
+        "02_Attribution_Pending/Garden_and_Details/PHOTO-2026-05-19-14-23-02(1).jpg",
+        "P35  /  Garden group"
+      ],
+      [
+        "Lightroom/IMG_6913.jpg",
+        "IMG_6913.CR2"
+      ]
+    ],
+    [
+      [
+        "01_Destroy_Dat_Denim/Garment_Details/PHOTO-2026-01-09-00-21-12 19.jpg",
+        "P20  /  Jacket back"
+      ]
+    ],
+    "outfit_sheet",
+    [
+      [
+        "Lightroom/IMG_6984.jpg",
+        "IMG_6984.CR2"
+      ],
+      [
+        "Lightroom/IMG_7045.jpg",
+        "IMG_7045.CR2"
+      ],
+      [
+        "Lightroom/IMG_7058.jpg",
+        "IMG_7058.CR2"
+      ]
+    ],
+    [
+      [
+        "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_6664.jpg",
+        "IMG_6664.jpg  /  Rocky tidal flat"
+      ],
+      [
+        "02_Attribution_Pending/Garden_and_Details/PHOTO-2026-05-19-14-23-53(1).jpg",
+        "P36  /  Raised sleeve"
+      ]
+    ],
+    [
+      [
+        "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_9953.jpg",
+        "IMG_9953.jpg  /  At the waterline"
+      ]
+    ]
+  ],
+  "stories": [
+    {
+      "slug": "archive-001",
+      "title": "ARCHIVE 001",
+      "label": "Coastal editorial",
+      "credit": "Destroy Dat Denim",
+      "description": "",
+      "credits": {},
+      "rows": [
+        [
+          [
+            "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_0004.jpg",
+            "IMG_0004.jpg  /  Coastal editorial"
+          ]
+        ],
+        [
+          [
+            "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_9992.jpg",
+            "IMG_9992.jpg  /  Tidal flats"
+          ],
+          [
+            "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_9821.jpg",
+            "IMG_9821.jpg  /  Jacket in shallow water"
+          ]
+        ],
+        [
+          [
+            "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_6664.jpg",
+            "IMG_6664.jpg  /  Rocky tidal flat"
+          ],
+          [
+            "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_9977.jpg",
+            "IMG_9977.jpg  /  Jacket on rocks"
+          ]
+        ],
+        [
+          [
+            "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_9768.jpg",
+            "IMG_9768.jpg  /  Overhead portrait"
+          ],
+          [
+            "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_9953.jpg",
+            "IMG_9953.jpg  /  At the waterline"
+          ]
+        ]
+      ]
+    }
+  ],
+  "about": "Fashion stylist and creator of Destroy Dat Denim.",
+  "about_image": [
+    "About/miya-tali.jpg",
+    "Miya Tali"
+  ],
+  "contact_methods": [],
+  "cover_inset": [
+    "Lightroom/IMG_6959.jpg",
+    "IMG_6959.CR2"
+  ],
+  "outfit_sheet": [
+    [
+      "Lightroom/IMG_6959.jpg",
+      "01 / IMG_6959.CR2"
+    ],
+    [
+      "Lightroom/IMG_7017.jpg",
+      "02 / IMG_7017.CR2"
+    ],
+    [
+      "Lightroom/IMG_7116.jpg",
+      "03 / IMG_7116.CR2"
+    ]
+  ],
+  "scrapbook": [
+    [
+      "polaroid",
+      [
+        [
+          "02_Attribution_Pending/Garden_and_Details/PHOTO-2026-05-19-14-23-02(1).jpg",
+          "P35  /  Garden group"
+        ]
+      ]
+    ],
+    [
+      "four-prints",
+      [
+        [
+          "Lightroom/IMG_6913.jpg",
+          "IMG_6913.CR2"
+        ],
+        [
+          "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_6664.jpg",
+          "IMG_6664.jpg  /  Rocky tidal flat"
+        ],
+        [
+          "Lightroom/IMG_7045.jpg",
+          "IMG_7045.CR2"
+        ],
+        [
+          "Lightroom/IMG_7058.jpg",
+          "IMG_7058.CR2"
+        ]
+      ]
+    ],
+    [
+      "tear",
+      [
+        [
+          "01_Destroy_Dat_Denim/Garment_Details/PHOTO-2026-01-09-00-21-12 19.jpg",
+          "P20  /  Jacket back"
+        ],
+        [
+          "02_Attribution_Pending/Garden_and_Details/PHOTO-2026-05-19-14-23-53(1).jpg",
+          "P36  /  Raised sleeve"
+        ]
+      ]
+    ],
+    [
+      "quiet",
+      [
+        [
+          "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_9953.jpg",
+          "IMG_9953.jpg  /  At the waterline"
+        ]
+      ]
+    ],
+    [
+      "outfit-proof",
+      [
+        [
+          "Lightroom/IMG_6959.jpg",
+          "01 / IMG_6959.CR2"
+        ],
+        [
+          "Lightroom/IMG_7017.jpg",
+          "02 / IMG_7017.CR2"
+        ],
+        [
+          "Lightroom/IMG_7116.jpg",
+          "03 / IMG_7116.CR2"
+        ]
+      ]
+    ],
+    [
+      "clipped",
+      [
+        [
+          "Lightroom/IMG_6984.jpg",
+          "IMG_6984.CR2"
+        ],
+        [
+          "01_Destroy_Dat_Denim/ARCHIVE_001_Coastal/IMG_9977.jpg",
+          "IMG_9977.jpg  /  Jacket on rocks"
+        ]
+      ]
+    ]
+  ]
+}

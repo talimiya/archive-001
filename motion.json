@@ -1,0 +1,22 @@
+[
+  {
+    "src": "media/motion/dji_mimo_20260518_185756_527_1779124820753_video.mp4",
+    "poster": "media/motion/dji_mimo_20260518_185756_527_1779124820753_video.jpg",
+    "title": "Indigo jeans",
+    "description": "On a wooden deck, a model turns in a tan jacket and indigo jeans. The turn shows the button fly, the wide legs and the pale print on the back pocket.",
+    "width": 1280,
+    "height": 720,
+    "duration": 15.72,
+    "silent": true
+  },
+  {
+    "src": "media/motion/dji_mimo_20260518_190034_531_1779124794336_video.mp4",
+    "poster": "media/motion/dji_mimo_20260518_190034_531_1779124794336_video.jpg",
+    "title": "Checked cuffs",
+    "description": "A model in a white top turns on the deck in dark trousers. Checked fabric shows at the waistband, front pockets and turned-up cuffs. The final turn reveals the back pockets.",
+    "width": 1280,
+    "height": 720,
+    "duration": 30.4,
+    "silent": true
+  }
+]
