@@ -100,13 +100,23 @@ class Page:
             return f'<a class="{cls}" href="{self.url(route, "index" if not route and not cls else "")}"{current}>{label}</a>'
 
         links = "".join(nav_link(route, label) for route, label in NAV)
+        social = ""
+        if self.theme == "home":
+            public_url = "https://talimiya.github.io/archive-001/"
+            cover = quote(CONTENT["opening"][0])
+            social = f"""<meta property="og:type" content="website">
+  <meta property="og:title" content="ARCHIVE 001">
+  <meta property="og:description" content="Fashion and visual archive by Miya Tali.">
+  <meta property="og:url" content="{public_url}">
+  <meta property="og:image" content="{public_url}media/{cover}">
+  <link rel="canonical" href="{public_url}">"""
         html = f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{escape(self.description)}">
-  <meta name="robots" content="noindex,nofollow">
+  {social}
   <title>ARCHIVE 001</title>
   <link rel="stylesheet" href="{self.prefix}archive.css?v=scrapbook-04">
   <script defer src="{self.prefix}viewer.js"></script>
